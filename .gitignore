@@ -1,0 +1,13 @@
+build/
+setup/payload.h
+setup/*.res
+*.exe
+*.dll
+*.zip
+*.o
+fireteam-*.txt
+zarmod-*.txt
+fireteam.ini
+!dist/fireteam.ini
+fireteam_owners.txt
+*.log
