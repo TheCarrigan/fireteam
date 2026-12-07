@@ -77,6 +77,10 @@ Each test ends with `ALL OK`. Each one also runs a control with its fix switched
 
 Releases are built by GitHub Actions (`.github/workflows/build.yml`) when a `v*` tag is pushed. The version is in `src/fireteam.c` (`FIRETEAM_VERSION`) and `setup/setup.rc`.
 
+## Forks and contributions
+
+Fork it, fix it, add to it: it's MIT licensed. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to build and test it, how to update it for a new game version, and the few ground rules that keep it acceptable to the game's developer (only your own code, keep it marked unofficial, keep leaderboards blocked). Pull requests are welcome.
+
 ## Reporting bugs
 
 [Open an issue](https://github.com/TheCarrigan/fireteam/issues/new?template=bug_report.md) with:
